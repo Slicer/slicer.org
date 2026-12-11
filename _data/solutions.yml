@@ -30,7 +30,7 @@
 
 - name: SlicerAstro
   description: An <b>Astronomy</b> extension for 3D Slicer providing interactive 3D visual analytics tool for HI (neutral Hydrogen) data.
-  link: https://github.com/Punzo/SlicerAstro/wiki
+  link: https://slicerastro.readthedocs.io
   image: assets/img/slicer-solutions/slicer-astro.png
 
 - name: SlicerCMF
